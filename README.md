@@ -204,7 +204,7 @@ oidc.requireRole('isAdmin', 'isEditor')
 Basically: if the cookie exists we will try to silently login in the user.
 
 This eliminates a strange behavior for our users.
-Most users considers the Social toolbar as the main place to log in into KTH. But if they used one app before they logged into the toolbar, a session was already created in that app which was anonymous.
+Most users considers the KPM toolbar as the main place to log in into KTH. But if they used one app before they logged into the toolbar, a session was already created in that app which was anonymous.
 
 By letting the app know, through the KTH_SSO_START cookie, that it should try again to log in the user, we get a better flow for the user.
 
